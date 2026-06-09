@@ -4,7 +4,25 @@ Perspective AI is a conversational AI assistant designed to encourage critical t
 
 The project combines a React frontend with a Flask backend and uses a locally hosted Ollama model for AI responses.
 
+![Version](https://img.shields.io/badge/version-v1.0-blue)
+![React](https://img.shields.io/badge/React-18-blue)
+![Flask](https://img.shields.io/badge/Flask-Python-green)
+![Ollama](https://img.shields.io/badge/Ollama-Llama3-orange)
+
 ---
+
+## Live Demo
+
+🌐 https://perspective-ai-lac.vercel.app
+
+## Highlights
+
+- 🤖 AI-powered assistant
+- 🧠 Perspective analysis
+- ⚖️ Bias awareness
+- 🔒 Privacy-friendly local AI
+- ⚡ React + Flask architecture
+- 🦙 Powered by Ollama & Llama 3
 
 ## Features
 
@@ -35,6 +53,18 @@ The project combines a React frontend with a Flask backend and uses a locally ho
 - Llama 3
 
 ---
+
+## Architecture
+
+User
+↓
+React Frontend
+↓
+Flask API
+↓
+Ollama
+↓
+Llama 3
 
 ## Project Structure
 
@@ -73,7 +103,7 @@ perspective-ai/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/perspective-ai.git
+git clone https://github.com/ashishyadav18/Perspective-AI.git
 cd perspective-ai
 ```
 
@@ -147,6 +177,9 @@ ollama list
 - Public cloud deployment
 - Better fact-checking system
 - Multi-model AI support
+- Conversation history
+- Export chat sessions
+
 
 ---
 
